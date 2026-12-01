@@ -1,10 +1,15 @@
-Third-party notices
-Blatmetro Browser embeds CefSharp, Chromium Embedded Framework (CEF), and Chromium through the CefSharp.Wpf.NETCore NuGet package.
+Уведомления о стороннем программном обеспечении
+Blatmetro Browser использует следующие сторонние компоненты:
+- CefSharp
+- Chromium Embedded Framework (CEF)
+- Chromium через NuGet-пакет CefSharp.Wpf.NETCore.
+Это отдельные проекты с открытым исходным кодом, каждый из которых имеет собственную лицензию и требования к указанию авторства.
 
-These are separate open-source projects with their own license and attribution requirements. This source archive does not bundle the Chromium runtime binaries. Before distributing a compiled installer or application, include the license texts and notices shipped with the exact NuGet/CEF binary packages used for that build.
+Данный архив исходного кода не содержит бинарных файлов среды Chromium.
 
-Project references:
+Перед распространением скомпилированного установщика или приложения необходимо включить тексты лицензий и уведомления, поставляемые вместе с точными NuGet-пакетами и бинарными пакетами CEF, использованными при сборке.
 
-CefSharp: https://github.com/cefsharp/CefSharp
-CEF: https://github.com/chromiumembedded/cef
-Chromium: https://www.chromium.org/Home/chromium-terms/
+Ссылки на проекты:
+- CefSharp: https://github.com/cefsharp/CefSharp
+- CEF: https://github.com/chromiumembedded/cef
+- Chromium: https://www.chromium.org/Home/chromium-terms/
